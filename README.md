@@ -6,6 +6,27 @@ I work on traffic simulation and signal timing optimisation. I also teach civil 
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/arnabz/)
 
+## Research & publications
+
+My research interests include **traffic operations, public transport, and transport network optimisation**. I am particularly interested in using game theory, simulation, and statistical modelling to evaluate practical interventions for cities such as Dhaka.
+
+### Accepted conference papers
+
+1. **Chowdhury, A.** (2026). **Evolutionary Game-Theoretic Traffic Signal Optimisation for Heterogeneous Traffic Using SUMO in Dhaka, Bangladesh.**  
+   *International Conference on Civil Engineering (ICCE 2026), BUET, Dhaka, Bangladesh, 17–19 December 2026.* **Accepted for presentation.**  
+   Develops a constrained evolutionary game-based green-time allocation method and examines how simulation assumptions affect heterogeneous traffic modelling at Bijoy Sarani.  
+   [Research code and simulation files](https://github.com/Arnab-Chowdhury/sumo-thesis)
+
+2. Majumder, J., Abhi, M. A. I., **Chowdhury, A.**, & Rahman, S. M. (2026). **Association between Monthly PM₂.₅ and Hospital-Reported Respiratory Deaths in Dhaka, Bangladesh.**  
+   *International Conference on Civil Engineering (ICCE 2026), BUET, Dhaka, Bangladesh, 17–19 December 2026.* **Accepted for presentation.**  
+   Examines monthly air pollution and hospital-reported respiratory mortality in Dhaka (2022–2024) using negative binomial regression, with sensitivity and uncertainty analyses.
+
+### Research code
+
+[**Traffic signal optimisation in SUMO — Bijoy Sarani, Dhaka**](https://github.com/Arnab-Chowdhury/sumo-thesis)
+
+Python and SUMO/TraCI code for evolutionary game-based signal timing, with network and demand files, experiment scripts, and documented simulation results.
+
 ## For students
 
 Looking for something to learn from or experiment with? Start here:
@@ -33,19 +54,6 @@ Click a thumbnail to open the corresponding YouTube playlist or video.
     <img src="https://img.youtube.com/vi/mFQ3ONXcxBs/0.jpg" alt="Watch video on YouTube" width="200" />
   </a>
 </p>
-
-## Research & collaboration
-
-My interests include **traffic operations, public transport, and transport network optimisation**, with an emphasis on problems relevant to cities such as Dhaka.
-
-### Featured project: traffic signal optimisation in SUMO
-
-[**Evolutionary game-based signal timing — Bijoy Sarani, Dhaka**](https://github.com/Arnab-Chowdhury/sumo-thesis)
-
-This project uses evolutionary game theory to allocate signal green time in a SUMO model of Bijoy Sarani intersection. It includes heterogeneous traffic calibration, survey-based demand, and comparisons with fixed-time signal plans.
-
-- **Tools and methods:** Python, SUMO/TraCI, evolutionary game theory, and simulation-based evaluation.
-- **In the repository:** network and demand files, signal-control code, experiment scripts, and documented results.
 
 ## Astronomy & outreach
 
