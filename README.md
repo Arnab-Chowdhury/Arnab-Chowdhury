@@ -10,15 +10,15 @@ I work on traffic simulation and signal timing optimisation. I also teach civil 
 
 My research interests include **traffic operations, public transport, and transport network optimisation**. I am particularly interested in using game theory, simulation, and statistical modelling to evaluate practical interventions for cities such as Dhaka.
 
-### Accepted conference papers
+### Conference papers
 
 1. **Chowdhury, A.** (2026). **Evolutionary Game-Theoretic Traffic Signal Optimisation for Heterogeneous Traffic Using SUMO in Dhaka, Bangladesh.**  
-   *International Conference on Civil Engineering (ICCE 2026), BUET, Dhaka, Bangladesh, 17–19 December 2026.* **Accepted for presentation.**  
+   *International Conference on Civil Engineering (ICCE 2026), BUET, Dhaka, Bangladesh, 17–19 December 2026.* **Oral Presentation.**  
    Develops a constrained evolutionary game-based green-time allocation method and examines how simulation assumptions affect heterogeneous traffic modelling at Bijoy Sarani.  
    [Research code and simulation files](https://github.com/Arnab-Chowdhury/sumo-thesis)
 
 2. Majumder, J., Abhi, M. A. I., **Chowdhury, A.**, & Rahman, S. M. (2026). **Association between Monthly PM₂.₅ and Hospital-Reported Respiratory Deaths in Dhaka, Bangladesh.**  
-   *International Conference on Civil Engineering (ICCE 2026), BUET, Dhaka, Bangladesh, 17–19 December 2026.* **Accepted for presentation.**  
+   *International Conference on Civil Engineering (ICCE 2026), BUET, Dhaka, Bangladesh, 17–19 December 2026.* **Oral Presentation.**  **Best Paper Award.**
    Examines monthly air pollution and hospital-reported respiratory mortality in Dhaka (2022–2024) using negative binomial regression, with sensitivity and uncertainty analyses.
 
 ### Research code
