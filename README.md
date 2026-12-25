@@ -4,7 +4,7 @@ I'm a **Lecturer in Civil Engineering at the University of Asia Pacific, Banglad
 
 I work on traffic simulation and signal timing optimisation. I also teach civil engineering and help students explore astronomy through Olympiads.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/arnabz/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/arnabz/)    [CV (PDF)](https://github.com/Arnab-Chowdhury/Arnab-Chowdhury/blob/main/Arnab_Chowdhury_CV.pdf)
 
 ## Research & publications
 
